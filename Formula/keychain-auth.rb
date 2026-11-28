@@ -5,13 +5,13 @@
 class KeychainAuth < Formula
   desc "Security policy daemon for AgentSecrets"
   homepage "https://agentsecrets.tech"
-  version "4.0.1"
+  version "4.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/The-17/keychain-auth/releases/download/v4.0.1/keychain-auth_4.0.1_darwin_amd64.tar.gz"
-      sha256 "ccf46aebe8762a1f73725e4095aa0b8d82168b554184bb4c56b49cbc18b1f905"
+      url "https://github.com/The-17/keychain-auth/releases/download/v4.1.0/keychain-auth_4.1.0_darwin_amd64.tar.gz"
+      sha256 "65221cce447167000dba2b7fb7bb3f0fcf3b788c03f82527b74bb9375fa770f9"
 
       define_method(:install) do
         bin.install "keychain-auth"
@@ -23,8 +23,8 @@ class KeychainAuth < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/The-17/keychain-auth/releases/download/v4.0.1/keychain-auth_4.0.1_darwin_arm64.tar.gz"
-      sha256 "2a66acea51e9106c8cd10db194f7961aae71a2b2e5ffe5ae96eb13073dcb43ea"
+      url "https://github.com/The-17/keychain-auth/releases/download/v4.1.0/keychain-auth_4.1.0_darwin_arm64.tar.gz"
+      sha256 "5639b02b4d5a5ff56fbd0f11f59d24a6bf7f7b1e32004e488058df034a15a6e2"
 
       define_method(:install) do
         bin.install "keychain-auth"
@@ -39,8 +39,8 @@ class KeychainAuth < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/The-17/keychain-auth/releases/download/v4.0.1/keychain-auth_4.0.1_linux_amd64.tar.gz"
-      sha256 "b57e10084c2e05e757bf279eb5e1dcb7cfbe5d848ffaad9077845f606d7984a3"
+      url "https://github.com/The-17/keychain-auth/releases/download/v4.1.0/keychain-auth_4.1.0_linux_amd64.tar.gz"
+      sha256 "778d9a170d7540d03be236a58019ed9117d108a89b592e74fefd87f4ead7b681"
       define_method(:install) do
         bin.install "keychain-auth"
         if OS.mac?
@@ -51,8 +51,8 @@ class KeychainAuth < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/The-17/keychain-auth/releases/download/v4.0.1/keychain-auth_4.0.1_linux_arm64.tar.gz"
-      sha256 "6bb6fa8b3c2649dc2e2bf6be0825f4f51d1054f4e14f273c7bf4454deae615f5"
+      url "https://github.com/The-17/keychain-auth/releases/download/v4.1.0/keychain-auth_4.1.0_linux_arm64.tar.gz"
+      sha256 "ee41a2b2b6ddc54947ba61f35155b8178157188d7dbb9adf22e5683158fcebbc"
       define_method(:install) do
         bin.install "keychain-auth"
         if OS.mac?
