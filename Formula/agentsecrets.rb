@@ -5,21 +5,21 @@
 class Agentsecrets < Formula
   desc "Zero-knowledge credential firewall for the AI era"
   homepage "https://github.com/The-17/agentsecrets"
-  version "3.3.7"
+  version "3.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/The-17/agentsecrets/releases/download/v3.3.7/agentsecrets_3.3.7_darwin_amd64.tar.gz"
-      sha256 "bec76ecc2c6384b8b6ae7359a658e560554cae26cf3aeee80a585adaafea0de8"
+      url "https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_darwin_amd64.tar.gz"
+      sha256 "55c35715ec38557e7984186c4f776145a6c4264e7226ee49a04ad59a7c965f8c"
 
       define_method(:install) do
         bin.install "agentsecrets"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/The-17/agentsecrets/releases/download/v3.3.7/agentsecrets_3.3.7_darwin_arm64.tar.gz"
-      sha256 "1da3fc3dac84fcb87775c923ed8a017a6b7c2dfa9724e0c8e84b1063cb05a188"
+      url "https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_darwin_arm64.tar.gz"
+      sha256 "3cd71d6950abfa96bd6d88dff84fff1ef3d1cc98ac632508e741a0df58573182"
 
       define_method(:install) do
         bin.install "agentsecrets"
@@ -29,15 +29,15 @@ class Agentsecrets < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/The-17/agentsecrets/releases/download/v3.3.7/agentsecrets_3.3.7_linux_amd64.tar.gz"
-      sha256 "ea2b79d616792673b4dc79d00a3fe4897c998d60b9237ec2a5e2ff35e947bf32"
+      url "https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_linux_amd64.tar.gz"
+      sha256 "f0b7dc657677f7b1b9a3c77830c41b3206f4783ad96dc0e38e153d3ec96c5114"
       define_method(:install) do
         bin.install "agentsecrets"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/The-17/agentsecrets/releases/download/v3.3.7/agentsecrets_3.3.7_linux_arm64.tar.gz"
-      sha256 "0d985b1809b92e047a02596ebdc27c8098e080c28bddf79143de7e5155272d24"
+      url "https://github.com/The-17/agentsecrets/releases/download/v3.4.0/agentsecrets_3.4.0_linux_arm64.tar.gz"
+      sha256 "cb7b360e9b113a60b4ad2d5650b3f08283d99ec19e7e20e0148470f42cec12bb"
       define_method(:install) do
         bin.install "agentsecrets"
       end
