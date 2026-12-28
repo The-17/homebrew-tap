@@ -11,7 +11,7 @@ class KeychainAuth < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/The-17/keychain-auth/releases/download/v4.1.1/keychain-auth_4.1.1_darwin_amd64.tar.gz"
-      sha256 "c509cb624e4cc39517e54bec06e713d256142b1455198ffb4d8789ce2e0ff2db"
+      sha256 "00ca579935247d9531ab1d078b0b7441d4f4cb665128de9bf99a53b4164f6f1e"
 
       define_method(:install) do
         bin.install "keychain-auth"
@@ -24,7 +24,7 @@ class KeychainAuth < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/The-17/keychain-auth/releases/download/v4.1.1/keychain-auth_4.1.1_darwin_arm64.tar.gz"
-      sha256 "8b62588a5fd83c939ea3d397646071abe06669021e2375fb03fe95723d140a4f"
+      sha256 "96b37a5cab46f97581d4d0931c6afd71264c0f476093e60e1d795047ddba4223"
 
       define_method(:install) do
         bin.install "keychain-auth"
@@ -40,7 +40,7 @@ class KeychainAuth < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/The-17/keychain-auth/releases/download/v4.1.1/keychain-auth_4.1.1_linux_amd64.tar.gz"
-      sha256 "4a456bd76d05182c024d12325c0aa22f2859405d3c7b12bf020b66be8837203d"
+      sha256 "bcca066199173dc33cddf34f01c3257e597dee4e6eab83e19e57e5abb7ca3d95"
       define_method(:install) do
         bin.install "keychain-auth"
         if OS.mac?
@@ -52,7 +52,7 @@ class KeychainAuth < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/The-17/keychain-auth/releases/download/v4.1.1/keychain-auth_4.1.1_linux_arm64.tar.gz"
-      sha256 "2187847db2953ad7c76b0b772934c08346af124e941c8a23baec15e3d941056e"
+      sha256 "e56a9e0fcc9c8426f531e1c2d72e3f6030c7829e610116823782fe1cb92f8dc6"
       define_method(:install) do
         bin.install "keychain-auth"
         if OS.mac?
